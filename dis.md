@@ -41,7 +41,8 @@ m = [(1, 2, 1), (2, 3, 3), (4, 8, 2), (10, 11, 1), (11, 12, 3), (12, 14, 1)]
 
 afterward the TQ p = d/m
 ```
-p = [(1, 2, 1), (2, 3, 0.6667), (4, 5, 1), (7, 8, 1), (10, 11, 1), (11, 12, 0.6667), (12, 14, 1)]
+p = [(1, 2, 1), (2, 3, 0.6667), (4, 5, 1), (7, 8, 1), (10, 11, 1),
+     (11, 12, 0.6667), (12, 14, 1)]
 ```
 [[https://github.com/bavla/TQ/blob/master/pics/max.png]]
 
@@ -49,12 +50,37 @@ and finally disMax(a,b) = ∑p = 7.3333 .
 
 ### disSum
 
-
+To compute the dissimilarity disMax(a,b) we first determine the TQ s = a+b
+```
+s = [(1, 2, 1), (2, 3, 4), (4, 5, 2), (5, 7, 4), (7, 8, 2), (10, 11, 1), (11, 12, 4), (12, 14, 1)]
+```
 [[https://github.com/bavla/TQ/blob/master/pics/a+b.png]]
 
-[[https://github.com/bavla/TQ/blob/master/pics/bina.png]] [[https://github.com/bavla/TQ/blob/master/pics/binb.png]]
+### disJaccard
 
-[[https://github.com/bavla/TQ/blob/master/pics/aib.png]] [[https://github.com/bavla/TQ/blob/master/pics/aub.png]]
+
+
+```
+A = [(1, 3, 1), (5, 8, 1), (11, 12, 1)]
+```
+[[https://github.com/bavla/TQ/blob/master/pics/bina.png]] 
+
+```
+B = [(2, 3, 1), (4, 7, 1), (10, 14, 1)]
+```
+[[https://github.com/bavla/TQ/blob/master/pics/binb.png]]
+
+```
+```
+
+[[https://github.com/bavla/TQ/blob/master/pics/aib.png]] 
+```
+```
+
+[[https://github.com/bavla/TQ/blob/master/pics/aub.png]]
+
+```
+```
 
  [[https://github.com/bavla/TQ/blob/master/pics/sum.png]]
 
