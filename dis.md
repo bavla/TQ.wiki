@@ -52,35 +52,38 @@ and finally disMax(a,b) = ∑p = 7.3333 .
 
 To compute the dissimilarity disMax(a,b) we first determine the TQ s = a+b
 ```
-s = [(1, 2, 1), (2, 3, 4), (4, 5, 2), (5, 7, 4), (7, 8, 2), (10, 11, 1), (11, 12, 4), (12, 14, 1)]
+s = [(1, 2, 1), (2, 3, 4), (4, 5, 2), (5, 7, 4), (7, 8, 2), (10, 11, 1),
+     (11, 12, 4), (12, 14, 1)]
 ```
 [[https://github.com/bavla/TQ/blob/master/pics/a+b.png]]
 
+afterward the TQ q = d/s
+```
+q = [(1, 2, 1), (2, 3, 0.5), (4, 5, 1), (7, 8, 1), (10, 11, 1), 
+     (11, 12, 0.5), (12, 14, 1)]
+```
+[[https://github.com/bavla/TQ/blob/master/pics/sum.png]]
+and finally disSum(a,b) = ∑q = 7 .
+
 ### disJaccard
 
-
-
+To compute the dissimilarity disJaccard(a,b) we first determine the binarized versions of TQs a and b: A = bin(a) and B = bin(b).
 ```
 A = [(1, 3, 1), (5, 8, 1), (11, 12, 1)]
 ```
 [[https://github.com/bavla/TQ/blob/master/pics/bina.png]] 
-
 ```
 B = [(2, 3, 1), (4, 7, 1), (10, 14, 1)]
 ```
 [[https://github.com/bavla/TQ/blob/master/pics/binb.png]]
-
+and their intersection i = A∩B and union u = A∪B : 
 ```
+i = [(2, 3, 1), (5, 7, 1), (11, 12, 1)]
 ```
-
 [[https://github.com/bavla/TQ/blob/master/pics/aib.png]] 
 ```
+u = [(1, 3, 1), (4, 8, 1), (10, 14, 1)]
 ```
-
 [[https://github.com/bavla/TQ/blob/master/pics/aub.png]]
 
-```
-```
-
- [[https://github.com/bavla/TQ/blob/master/pics/sum.png]]
-
+and finally  disJaccard(a,b) = 1 - ∑i / ∑u = 1 - 4/10 = 0.6 .
