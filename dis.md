@@ -37,6 +37,8 @@ To compute the dissimilarity disMax(a,b) we first determine the TQ m = max(a,b)
 ```
 m = [(1, 2, 1), (2, 3, 3), (4, 8, 2), (10, 11, 1), (11, 12, 3), (12, 14, 1)]
 ```
+[[https://github.com/bavla/TQ/blob/master/pics/amb.png]] 
+
 afterward the TQ p = d/m
 ```
 p = [(1, 2, 1), (2, 3, 0.6667), (4, 5, 1), (7, 8, 1), (10, 11, 1), (11, 12, 0.6667), (12, 14, 1)]
@@ -47,7 +49,6 @@ and finally disMax(a,b) = ∑p = 7.3333 .
 
 ### disSum
 
-[[https://github.com/bavla/TQ/blob/master/pics/amb.png]] 
 
 [[https://github.com/bavla/TQ/blob/master/pics/a+b.png]]
 
