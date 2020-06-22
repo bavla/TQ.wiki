@@ -21,6 +21,8 @@ b = [ (2,3,3), (4,7,2), (10,14,1) ]
 ```
 [[https://github.com/bavla/TQ/blob/master/pics/b.png]]
 
+### disAbs
+
 To compute the dissimilarity disAbs(a,b) we first determine the TQ d = |a-b|
 ```
 d = [(1, 2, 1), (2, 3, 2), (4, 5, 2), (7, 8, 2), (10, 11, 1), (11, 12, 2), (12, 14, 1)]
@@ -28,6 +30,8 @@ d = [(1, 2, 1), (2, 3, 2), (4, 5, 2), (7, 8, 2), (10, 11, 1), (11, 12, 2), (12, 
 [[https://github.com/bavla/TQ/blob/master/pics/a-b.png]]
 
 and then disAbs(a,b) = ∑d = 12 .
+
+### disMax
 
 To compute the dissimilarity disMax(a,b) we first determine the TQ m = max(a,b)
 ```
@@ -41,6 +45,7 @@ p = [(1, 2, 1), (2, 3, 0.6667), (4, 5, 1), (7, 8, 1), (10, 11, 1), (11, 12, 0.66
 
 and finally disMax(a,b) = ∑p = 7.3333 .
 
+### disSum
 
 [[https://github.com/bavla/TQ/blob/master/pics/amb.png]] 
 
