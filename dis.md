@@ -5,9 +5,9 @@
 Let a and b TQs, bin(a) a binarized version of the TQ a, and ∑a the total of the TQ a.
 
   * disAbs(a,b) = ∑|a-b|
-  * disJaccard(a,b) = 1 - ∑(bin(a)∩bin(b)) / ∑(bin(a)∪bin(b))
   * disMax(a,b) = ∑(|a-b| / max(a,b))
   * disSum(a,b) = ∑(|a-b| / (a+b))
+  * disJaccard(a,b) = 1 - ∑(bin(a)∩bin(b)) / ∑(bin(a)∪bin(b))
 
 ## Examples
 
@@ -29,16 +29,26 @@ d = [(1, 2, 1), (2, 3, 2), (4, 5, 2), (7, 8, 2), (10, 11, 1), (11, 12, 2), (12, 
 
 and then disAbs(a,b) = ∑d = 12 .
 
+To compute the dissimilarity disMax(a,b) we first determine the TQ m = max(a,b)
+```
+m = [(1, 2, 1), (2, 3, 3), (4, 8, 2), (10, 11, 1), (11, 12, 3), (12, 14, 1)]
+```
+afterward the TQ p = d/m
+```
+p = [(1, 2, 1), (2, 3, 0.6667), (4, 5, 1), (7, 8, 1), (10, 11, 1), (11, 12, 0.6667), (12, 14, 1)]
+```
+[[https://github.com/bavla/TQ/blob/master/pics/max.png]]
 
-```
-a = [ (1,3,1), (5,8,2), (11,12,3) ]
-```
+and finally disMax(a,b) = ∑p = 7.3333 .
+
+
+[[https://github.com/bavla/TQ/blob/master/pics/amb.png]] 
+
 [[https://github.com/bavla/TQ/blob/master/pics/a+b.png]]
 
 [[https://github.com/bavla/TQ/blob/master/pics/bina.png]] [[https://github.com/bavla/TQ/blob/master/pics/binb.png]]
 
 [[https://github.com/bavla/TQ/blob/master/pics/aib.png]] [[https://github.com/bavla/TQ/blob/master/pics/aub.png]]
 
-[[https://github.com/bavla/TQ/blob/master/pics/max.png]] [[https://github.com/bavla/TQ/blob/master/pics/sum.png]]
+ [[https://github.com/bavla/TQ/blob/master/pics/sum.png]]
 
-[[https://github.com/bavla/TQ/blob/master/pics/amb.png]] 
