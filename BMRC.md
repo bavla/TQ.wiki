@@ -65,6 +65,8 @@ We continue in R
 
 ```
 [[https://github.com/bavla/TQ/blob/master/BM/Terr50maxTolDendro.png]]  [[https://github.com/bavla/TQ/blob/master/BM/Terr50avgTolDendro.png]]
+
+It seems that the clustering space is not homogenous. We replace heights with the corresponding ranks.
 ```
 
 ```
