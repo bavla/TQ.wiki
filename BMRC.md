@@ -80,12 +80,32 @@ It seems that the clustering space is not homogenous. We replace heights with th
 [[https://github.com/bavla/TQ/blob/master/BM/Terr50avgTolRankDendro.png]]
 
 From the dendrogram, we see that there are 6 clusters. We save the partition in the file `Terr50rank6.clu`.
-```
+
+## Visualizing the network matrix - heatmap
+
+https://cran.r-project.org/web/packages/plot.matrix/vignettes/plot.matrix.html
 
 ```
+> library('plot.matrix')
+> NN <- log2(Net)
+> NN[NN == -Inf] <- NA 
+> N <- NN[RI$order,RI$order]
+> hc <- rev(heat.colors(50))
+> plot(N,axis.col=list(side=1,las=2),axis.row=list(side=2,las=1),cex=0.7,border=NA)
+```
+[[https://github.com/bavla/TQ/blob/master/BM/Terr50avgTolRankMat.png]]
 
+https://www.rdocumentation.org/packages/grDevices/versions/3.6.2/topics/pdf
 
 ```
+> pdf("matrix.pdf",width=12,height=12,paper="special")
+> opar <- par()
+> par(mar=c(7.0, 6.5, 4.1, 4.8))
+> plot(N,axis.col=list(side=1,las=2),axis.row=list(side=2,las=1),cex.axis=0.9,border=NA,
++ col=hc,na.col="cyan",main="Terror 50",xlab="",ylab="")
+> dev.off()
+> par(opar)
+
 ```
 
 ```
