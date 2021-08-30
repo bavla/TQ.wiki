@@ -64,7 +64,7 @@ We continue in R
 > table(CIT5)
 
 ```
-
+[[https://github.com/bavla/TQ/blob/master/pics/a.png]] 
 ```
 
 ```
