@@ -1,5 +1,7 @@
 # Blockmodeling and clustering with relational constraints
 
+## Creating a file with TQs totals in Python
+
 In Python we create a Pajek file `Terror50tot.net` with totals of TQs as weights
 ```
 gdir = 'D:/vlado/work/Python/graph/Nets'
@@ -19,6 +21,9 @@ for e in G._links:
     G.setLink(e,'tot',TQ.total(tq))
 G.savePajek(file='Terror50tot.net',key='tot',coord=False)
 ```
+
+## Clustering with relational constraints in Pajek
+
 In Pajek we make a hierarchical clustering with relational constraints. The dissimilarity is d(u,v) = 1 / tot(u,v) .
 ```
 read Terror50tot.net
@@ -28,6 +33,9 @@ Save partition (button) Terr50aveTol.clu
 Select vector heights
 Save vector (button) Terr50aveTolH.vec
 ```
+
+## Visualization in R
+
 We continue in R
 ```
 > wdir <- "D:/vlado/work/Python/graph/JSON/tBM"
