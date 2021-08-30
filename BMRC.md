@@ -153,5 +153,7 @@ for e in G._links:
     u,v,d,r,w = G._links[e]
     i = C[u-1]-1; j = C[v-1]-1
     A[i,j] = TQ.sum(A[i,j],w['tq']) 
-
+JS = json.dumps(A.tolist())
+js = open("Activity6.json","w")
+js.write(JS); js.close()
 ```
