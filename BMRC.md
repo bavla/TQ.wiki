@@ -116,6 +116,9 @@ https://www.rdocumentation.org/packages/grDevices/versions/3.6.2/topics/pdf
 > par(opar)
 
 ```
+
+## Activities between clusters
+
 Back to Python
 
 [W3 schools:numpy:arrays](https://www.w3schools.com/python/numpy/numpy_creating_arrays.asp); [Numpy:doc:basics](https://numpy.org/doc/stable/user/basics.rec.html#)
