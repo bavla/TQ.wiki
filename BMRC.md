@@ -83,6 +83,25 @@ It seems that the clustering space is not homogenous. We replace heights with th
 > table(rC$part)
  1  2  3  4  5  6 
 15  8  3 13  9  2 
+> RI$labels[rC$part==1]
+ [1] "united_states" "attack"        "taliban"       "afghanistan"   "bin_laden"    
+ [6] "military"      "country"       "tuesday"       "force"         "day"          
+[11] "week"          "air"           "strike"        "pakistan"      "bomb"         
+> RI$labels[rC$part==2]
+[1] "people"    "pres_bush" "american"  "war"       "terrorism" "group"     "terrorist"
+[8] "nation"   
+> RI$labels[rC$part==3]
+[1] "plane"  "hijack" "flight"
+> RI$labels[rC$part==4]
+ [1] "new_york"        "washington"      "official"        "world_trade_ctr" "security"       
+ [6] "city"            "pentagon"        "time"            "tell"            "airport"        
+[11] "tower"           "wednesday"       "police"         
+> RI$labels[rC$part==5]
+[1] "government" "leader"     "world"      "worker"     "office"     "minister"   "afghan"    
+[8] "buildng"    "foreign"   
+> RI$labels[rC$part==6]
+[1] "anthrax" "new"    
+> 
 > vector2clu(rC$part,Clu="Terr50rank6.clu")
 ```
 [[https://github.com/bavla/TQ/blob/master/BM/Terr50avgTolRankDendro.png]]
