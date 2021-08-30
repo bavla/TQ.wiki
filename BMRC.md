@@ -75,10 +75,11 @@ It seems that the clustering space is not homogenous. We replace heights with th
 > table(rC$part)
  1  2  3  4  5  6 
 15  8  3 13  9  2 
+> vector2clu(rC$part,Clu="Terr50rank6.clu")
 ```
 [[https://github.com/bavla/TQ/blob/master/BM/Terr50avgTolRankDendro.png]]
 
-From the dendrogram, we see that there are 6 clusters. 
+From the dendrogram, we see that there are 6 clusters. We save the partition in the file `Terr50rank6.clu`.
 ```
 
 ```
