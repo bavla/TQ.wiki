@@ -108,5 +108,9 @@ https://www.rdocumentation.org/packages/grDevices/versions/3.6.2/topics/pdf
 > par(opar)
 
 ```
+Back to Python
+```
+G.loadPajekClu(key="rank",file="Terr50rank6.clu")
+p =  { u: G.getNode(u,key="rank") for u in G._nodes }
 
 ```
