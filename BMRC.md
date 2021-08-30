@@ -70,9 +70,11 @@ It seems that the clustering space is not homogenous. We replace heights with th
 ```
 > tmp <- RI$height; RI$height <- derivedTree(RI,'rank')
 > plot(RI,hang=-1,cex=0.7,main="Terror 50/Average/Tolerant",lwd=1)
-
-> CITR6 <- cutree(RI,k=6)
-> table(CITR6)
+> RC <- list(merge=RI$merge,n=n)
+> rC <- varCutree(RC,rep(1,50),1,15)
+> table(rC$part)
+ 1  2  3  4  5  6 
+15  8  3 13  9  2 
 ```
 [[https://github.com/bavla/TQ/blob/master/BM/Terr50avgTolRankDendro.png]]
 
