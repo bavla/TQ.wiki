@@ -75,6 +75,7 @@ It seems that the clustering space is not homogenous. We replace heights with th
 ```
 [[https://github.com/bavla/TQ/blob/master/BM/Terr50avgTolRankDendro.png]]
 
+From the dendrogram, we see that there are 6 clusters. 
 ```
 
 ```
