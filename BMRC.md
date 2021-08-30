@@ -91,7 +91,8 @@ https://cran.r-project.org/web/packages/plot.matrix/vignettes/plot.matrix.html
 > NN[NN == -Inf] <- NA 
 > N <- NN[RI$order,RI$order]
 > hc <- rev(heat.colors(50))
-> plot(N,axis.col=list(side=1,las=2),axis.row=list(side=2,las=1),cex=0.7,border=NA)
+> plot(N,axis.col=list(side=1,las=2),axis.row=list(side=2,las=1),cex.axis=0.6,border=NA,
++ col=hc,na.col="cyan",main="Terror 50",xlab="",ylab="")
 ```
 [[https://github.com/bavla/TQ/blob/master/BM/Terr50avgTolRankMat.png]]
 
