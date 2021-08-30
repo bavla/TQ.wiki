@@ -111,6 +111,15 @@ https://www.rdocumentation.org/packages/grDevices/versions/3.6.2/topics/pdf
 Back to Python
 ```
 G.loadPajekClu(key="rank",file="Terr50rank6.clu")
-p =  { u: G.getNode(u,key="rank") for u in G._nodes }
+C =   [ G.getNode(u,key="rank") for u in G._nodes ]
+
+k = max(C)
+A = np.empty((k, k),dtype='O')
+for r in range(k):
+    for c in range(k): A[r,c] = []
+for e in G._links:
+    u,v,d,r,w = G._links[e]
+    i = C[u-1]-1; j = C[v-1]-1
+    A[i,j] = TQ.sum(A[i,j],w['tq']) 
 
 ```
