@@ -164,5 +164,23 @@ and back to R
 > JSON <- "Activity6.json"
 > library(jsonlite)
 > Act <- fromJSON(JSON,flatten=TRUE)
+> k <- length(Act)
+```
+We will use the approach from https://github.com/bavla/Cores/wiki/papTervis
+
+```
+> # get column labels
+> ddir <- "D:/vlado/work/Python/graph/JSON/tcores/"
+> JS <- paste(ddir,"terror/Ter12core.json",sep="")
+> Core <- fromJSON(JS,flatten=TRUE)
+> L <- unlist(Core$Tlabs)
+> ind <- as.integer(names(L))
+> cnam <- rep("",m); cnam[ind] <- unname(L)
+> Tmin <- Core$time[1]; Tmax <- Core$time[2]
+> # construct the matrix 
+> n <- (k*(k+1))%/%2; m <- Tmax-Tmin
+> T <- matrix(NA,nrow=n,ncol=m)
+
+> colnames(T) <- cnam
 
 ```
