@@ -30,6 +30,38 @@ Save vector (button) Terr50aveTolH.vec
 ```
 We continue in R
 ```
+> wdir <- "D:/vlado/work/Python/graph/JSON/tBM"
+> setwd(wdir)
+> source("https://raw.githubusercontent.com/bavla/Rnet/master/R/Pajek.R")
+> Net <- net2matrix("Terror50tot.net")
+> dim(Net) 
+> # Max / Tolerant
+> RM <- RC2dendro("Terr50maxTol.clu")
+> HM <- read.csv("Terr50maxTolH.vec",header=FALSE,skip=51)[[1]]
+> RM$height <- HM
+> RM$method <- "Maximum/Tolerant"
+> RM$dist.method <- "Total"
+> class(RM) <- "hclust"
+> RM$call <- "Pajek.data"
+> RM$labels <- rownames(Net)
+> n <- nrow(Net); nm <- n-1
+> RM$order <- orDendro(RM$merge,nm)
+> plot(RM,hang=-1,cex=0.7,main="Terror 50/Maximum/Tolerant",lwd=1)
+> CMT5 <- cutree(RM, k = 5)
+> table(CMT5)
+> # Average / Tolerant
+> RI <- Pajek2R("Terr50avgTol.clu")
+> HI <- read.csv("Terr50avgTolH.vec",header=FALSE,skip=51)[[1]]
+> RI$height <- HI
+> RI$method <- "Average/Tolerant"
+> RI$dist.method <- "Total"
+> class(RI) <- "hclust"
+> RI$call <- "Pajek.data"
+> RI$labels <- rownames(Net)
+> RI$order <- orDendro(RI$merge,nm)
+> plot(RI,hang=-1,cex=0.7,main="Terror 50/Average/Tolerant",lwd=1)
+> CIT5 <- cutree(RI, k = 5)
+> table(CIT5)
 
 ```
 
