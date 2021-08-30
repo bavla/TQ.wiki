@@ -157,3 +157,12 @@ JS = json.dumps(A.tolist())
 js = open("Activity6.json","w")
 js.write(JS); js.close()
 ```
+
+and back to R
+
+```
+> JSON <- "Activity6.json"
+> library(jsonlite)
+> Act <- fromJSON(JSON,flatten=TRUE)
+
+```
