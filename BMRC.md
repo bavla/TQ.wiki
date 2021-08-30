@@ -117,6 +117,8 @@ https://www.rdocumentation.org/packages/grDevices/versions/3.6.2/topics/pdf
 
 ```
 Back to Python
+
+[W3 schools:numpy:arrays](https://www.w3schools.com/python/numpy/numpy_creating_arrays.asp); [Numpy:doc:basics](https://numpy.org/doc/stable/user/basics.rec.html#)
 ```
 G.loadPajekClu(key="rank",file="Terr50rank6.clu")
 C =   [ G.getNode(u,key="rank") for u in G._nodes ]
