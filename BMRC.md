@@ -60,13 +60,27 @@ We continue in R
 > RI$labels <- rownames(Net)
 > RI$order <- orDendro(RI$merge,nm)
 > plot(RI,hang=-1,cex=0.7,main="Terror 50/Average/Tolerant",lwd=1)
-> CIT5 <- cutree(RI, k = 5)
+> CIT5 <- cutree(RI,k=5)
 > table(CIT5)
 
 ```
 [[https://github.com/bavla/TQ/blob/master/BM/Terr50maxTolDendro.png]]  [[https://github.com/bavla/TQ/blob/master/BM/Terr50avgTolDendro.png]]
 
 It seems that the clustering space is not homogenous. We replace heights with the corresponding ranks.
+```
+> tmp <- RI$height; RI$height <- derivedTree(RI,'rank')
+> plot(RI,hang=-1,cex=0.7,main="Terror 50/Average/Tolerant",lwd=1)
+> CITR6 <- cutree(RI,k=6)
+> table(CITR6)
+```
+[[https://github.com/bavla/TQ/blob/master/BM/Terr50avgTolRankDendro.png]]
+
+```
+
+```
+
+
+```
 ```
 
 ```
