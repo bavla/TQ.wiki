@@ -70,6 +70,7 @@ It seems that the clustering space is not homogenous. We replace heights with th
 ```
 > tmp <- RI$height; RI$height <- derivedTree(RI,'rank')
 > plot(RI,hang=-1,cex=0.7,main="Terror 50/Average/Tolerant",lwd=1)
+
 > CITR6 <- cutree(RI,k=6)
 > table(CITR6)
 ```
