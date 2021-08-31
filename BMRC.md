@@ -230,6 +230,10 @@ We will use the approach from https://github.com/bavla/Cores/wiki/papTervis
 ```
 We draw it in Pajek (the weights are transformed by sqrt) and export it in SVG. We improve the picture (positions of loops) using Inkscape.
 
+
+[[https://github.com/bavla/TQ/blob/master/BM/Terr50tot6IS.png]]
+
+
 ```
 > library('plot.matrix')
 > opar <- par()
