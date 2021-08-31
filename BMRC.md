@@ -227,3 +227,8 @@ We will use the approach from https://github.com/bavla/Cores/wiki/papTervis
 +  col=hc,na.col="cyan",main="Terror 50 / max",xlab="",ylab="")
 > 
 ```
+
+
+[[https://github.com/bavla/TQ/blob/master/BM/Terr50act6.png]]
+[[https://github.com/bavla/TQ/blob/master/BM/Terr50act6log.png]]
+[[https://github.com/bavla/TQ/blob/master/BM/Terr50act6max.png]]
