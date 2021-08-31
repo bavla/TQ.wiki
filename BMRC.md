@@ -73,7 +73,7 @@ http://vladowiki.fmf.uni-lj.si/doku.php?id=notes:clu:cluster
 > table(CIT5)
 
 ```
-[[https://github.com/bavla/TQ/blob/master/BM/Terr50maxTolDendro.png]]  [[https://github.com/bavla/TQ/blob/master/BM/Terr50avgTolDendro.png]]
+[[https://github.com/bavla/TQ/blob/master/BM/Terr50maxiTolDendro.png]]  [[https://github.com/bavla/TQ/blob/master/BM/Terr50miniTolDendro.png]][[https://github.com/bavla/TQ/blob/master/BM/Terr50avgTolDendro.png]]
 
 It seems that the clustering space is not homogenous. We replace heights with the corresponding ranks.
 ```
