@@ -180,7 +180,39 @@ We will use the approach from https://github.com/bavla/Cores/wiki/papTervis
 > # construct the matrix 
 > n <- (k*(k+1))%/%2; m <- Tmax-Tmin
 > T <- matrix(NA,nrow=n,ncol=m)
-
 > colnames(T) <- cnam
-
+> i <- 0; rnam <- rep("",n)
+> for(u in 1:k) { 
++   R <- Act[[u]]
++   for(v in u:k) {
++     i <- i+1; rnam[i] <- paste(u,":",v,sep=""); L <- R[[v]]  
++     for(j in 1:nrow(L)){
++       tq <- L[j,]; s <- tq[1]; f <- tq[2]; w <- tq[3]
++       for(t in (s-Tmin+1):(f-Tmin)) T[i,t] <- w
++ } } }
+> rownames(T) <- rnam
+> T[,1:12]
+    sep-11 sep-12 sep-13 sep-14 sep-15 sep-16 sep-17 sep-18 sep-19 sep-20 sep-21 sep-22
+1:1    191    279    155    151    321    229    115    115    125    105    119     70
+1:2     86     93     32     47     83     66     29     30     31     21     23     13
+1:3     34     50     22     10     21     12     10      6      7      6      7      6
+1:4    145    183     79     49    131     87     36     51     55     54     32     22
+1:5     44     21     11     18     24     12     12     17     18     13      7      8
+1:6      5      3     NA     NA     NA     NA     NA      1      1     NA     NA      2
+2:2     70     56     10     20     34     29     22     31     31     18     23     17
+2:3      6      1      1      9      6     NA     NA      2      2     NA     NA     NA
+2:4     42     44     20     18     16     18     11     13     14     11      5      5
+2:5      8     28      3      9     12      4      3      6      7      7      8      2
+2:6     NA     NA     NA     NA      2      1     NA      2      2     NA     NA     NA
+3:3     53     77     42     17     28     16      5      6      6     10      5      1
+3:4     30     44     29     26     25     18      8      1      1      4      8      3
+3:5      1      1     NA      1     NA     NA     NA     NA     NA     NA     NA     NA
+3:6     NA     NA     NA      1     NA     NA     NA     NA     NA     NA     NA     NA
+4:4    378    373    172    138    209    139     60     65     68     68     65     27
+4:5     16     30     12      8      8     NA      5      2      2      5      3      1
+4:6     NA      3     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+5:5     66     44     19      6     20     12     18     17     18     16     12      4
+5:6     NA      1     NA     NA     NA      1     NA     NA     NA     NA     NA     NA
+6:6     NA     NA     NA     NA     NA      2     NA     NA     NA     NA     NA     NA
+> 
 ```
