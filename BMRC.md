@@ -214,5 +214,13 @@ We will use the approach from https://github.com/bavla/Cores/wiki/papTervis
 5:5     66     44     19      6     20     12     18     17     18     16     12      4
 5:6     NA      1     NA     NA     NA      1     NA     NA     NA     NA     NA     NA
 6:6     NA     NA     NA     NA     NA      2     NA     NA     NA     NA     NA     NA
+> library('plot.matrix')
+> opar <- par()
+> par(mar=c(5.1, 4.5, 4.1, 4.5))
+> plot(T,axis.col=list(side=1,las=2),axis.row=list(side=2,las=1),cex.axis=0.6,border=NA,
++  col=hc,na.col="cyan",main="Terror 50",xlab="",ylab="")
+> Tlog <- log2(T)
+> plot(Tlog,axis.col=list(side=1,las=2),axis.row=list(side=2,las=1),cex.axis=0.6,border=NA,
++  col=hc,na.col="cyan",main="Terror 50 / log2",xlab="",ylab="")
 > 
 ```
