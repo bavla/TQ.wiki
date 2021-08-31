@@ -222,5 +222,8 @@ We will use the approach from https://github.com/bavla/Cores/wiki/papTervis
 > Tlog <- log2(T)
 > plot(Tlog,axis.col=list(side=1,las=2),axis.row=list(side=2,las=1),cex.axis=0.6,border=NA,
 +  col=hc,na.col="cyan",main="Terror 50 / log2",xlab="",ylab="")
+> TM <- t(apply(T,1,function(x) x/max(x,na.rm = TRUE)))
+> plot(TM,axis.col=list(side=1,las=2),axis.row=list(side=2,las=1),cex.axis=0.6,border=NA,
++  col=hc,na.col="cyan",main="Terror 50 / max",xlab="",ylab="")
 > 
 ```
