@@ -253,3 +253,16 @@ We draw it in Pajek (the weights are transformed by sqrt) and export it in SVG. 
 [[https://github.com/bavla/TQ/blob/master/BM/Terr50act6.png]]
 [[https://github.com/bavla/TQ/blob/master/BM/Terr50act6log.png]]
 [[https://github.com/bavla/TQ/blob/master/BM/Terr50act6max.png]]
+
+
+To compare the details we can use the overlapping histograms
+https://github.com/bavla/SocNet/wiki/CombHist#overlapping-histograms
+
+```
+> source("https://raw.githubusercontent.com/bavla/Nets/master/source/hist.R")
+> TQ1 <- list("1:1",Act[[1]][[1]]); TQ2 <- list("4:4",Act[[4]][[4]])
+> coHist(TQ1,TQ2,1,66,xlab=10)
+```
+[[https://github.com/bavla/TQ/blob/master/BM/Terr50cohist11-44.png]]
+
+
