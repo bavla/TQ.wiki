@@ -214,6 +214,23 @@ We will use the approach from https://github.com/bavla/Cores/wiki/papTervis
 5:5     66     44     19      6     20     12     18     17     18     16     12      4
 5:6     NA      1     NA     NA     NA      1     NA     NA     NA     NA     NA     NA
 6:6     NA     NA     NA     NA     NA      2     NA     NA     NA     NA     NA     NA
+> Tot <- matrix(0,nrow=k,ncol=k)
+> i <- 0; rs <- rowSums(T,na.rm=TRUE)
+> for(u in 1:k) for(v in u:k) {i <- i+1; Tot[u,v] <- Tot[v,u] <- rs[i]} 
+> rownames(Tot) <- colnames(Tot) <- as.character(1:k)
+> Tot
+     1    2   3    4   5  6
+1 5511 1398 539 1931 514 69
+2 1398 1001  44  503 211 22
+3  539   44 382  301   7  1
+4 1931  503 301 3043 206  8
+5  514  211   7  206 576 32
+6   69   22   1    8  32 26
+> matrix2net(Tot,Net="Total6.net")
+```
+We draw it in Pajek (the weights are transformed by sqrt) and export it in SVG. We improve the picture (positions of loops) using Inkscape.
+
+```
 > library('plot.matrix')
 > opar <- par()
 > par(mar=c(5.1, 4.5, 4.1, 4.5))
