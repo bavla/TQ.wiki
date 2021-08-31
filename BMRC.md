@@ -37,6 +37,7 @@ Save vector (button) Terr50aveTolH.vec
 ## Visualization in R
 
 We continue in R
+http://vladowiki.fmf.uni-lj.si/doku.php?id=notes:clu:cluster
 ```
 > wdir <- "D:/vlado/work/Python/graph/JSON/tBM"
 > setwd(wdir)
