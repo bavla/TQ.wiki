@@ -257,6 +257,7 @@ We draw it in Pajek (the weights are transformed by sqrt) and export it in SVG. 
 
 
 To compare the details we can use the overlapping histograms
+https://github.com/bavla/Nets/wiki/hist
 https://github.com/bavla/SocNet/wiki/CombHist#overlapping-histograms
 
 ```
