@@ -267,4 +267,20 @@ https://github.com/bavla/SocNet/wiki/CombHist#overlapping-histograms
 ```
 [[https://github.com/bavla/TQ/blob/master/BM/Terr50cohist11-44.png]]
 
+```
+> siHist(TQ1,1,66,xlab=10)
+> TQnormal <- function(tq,units=100){
++   tot <- sum(tq[,3],na.rm=TRUE)
++   if(tot == 0) return(tq)
++   tq[,3] = tq[,3]*(units/tot)
++   return(tq)
++ }
+> TQ1n <- list("1:1",TQnormal(Act[[1]][[1]],1000))
+> siHist(TQ1n,1,66,xlab=10)
+> TQ2n <- list("4:4",TQnormal(Act[[4]][[5]],1000))
+> coHist(TQ1n,TQ2n,1,66,xlab=10)
+```
 
+[[https://github.com/bavla/TQ/blob/master/BM/Terr50sihist11.png]]
+[[https://github.com/bavla/TQ/blob/master/BM/Terr50sihist11n.png]]
+[[https://github.com/bavla/TQ/blob/master/BM/Terr50cohist11-44n.png]]
