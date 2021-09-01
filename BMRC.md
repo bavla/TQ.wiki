@@ -277,7 +277,7 @@ https://github.com/bavla/SocNet/wiki/CombHist#overlapping-histograms
 + }
 > TQ1n <- list("1:1",TQnormal(Act[[1]][[1]],1000))
 > siHist(TQ1n,1,66,xlab=10)
-> TQ2n <- list("4:4",TQnormal(Act[[4]][[5]],1000))
+> TQ2n <- list("4:4",TQnormal(Act[[4]][[4]],1000))
 > coHist(TQ1n,TQ2n,1,66,xlab=10)
 ```
 
