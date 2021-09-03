@@ -1,4 +1,5 @@
 # Blockmodeling and clustering with relational constraints
+August/September 2021 for EUSN 2021
 
 We will illustrate the approach by analyzing the file [Terror50.json](https://github.com/bavla/TQ/blob/master/BM/Terror50.json).
 
