@@ -1,5 +1,7 @@
 # Blockmodeling and clustering with relational constraints
 
+We will illustrate the approach by analyzing the file [Terror50.json](https://github.com/bavla/TQ/blob/master/BM/Terror50.json).
+
 ## Creating a file with TQs totals in Python
 
 In Python we create a Pajek file `Terror50tot.net` with totals of TQs as weights
@@ -36,8 +38,8 @@ Save vector (button) Terr50aveTolH.vec
 
 ## Visualization in R
 
-We continue in R
-http://vladowiki.fmf.uni-lj.si/doku.php?id=notes:clu:cluster
+We continue in R following the scheme from
+[cluster](http://vladowiki.fmf.uni-lj.si/doku.php?id=notes:clu:cluster):
 ```
 > wdir <- "D:/vlado/work/Python/graph/JSON/tBM"
 > setwd(wdir)
