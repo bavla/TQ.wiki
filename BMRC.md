@@ -288,3 +288,27 @@ https://github.com/bavla/SocNet/wiki/CombHist#overlapping-histograms
 [[https://github.com/bavla/TQ/blob/master/BM/Terr50sihist11n.png]]
 [[https://github.com/bavla/TQ/blob/master/BM/Terr50cohist11-44n.png]]
 [[https://github.com/bavla/TQ/blob/master/BM/Terr50cohist34-45n.png]]
+
+```
+> TQ1n <- list("1:1",TQnormal(Act[[1]][[1]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("1:2",TQnormal(Act[[1]][[2]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("1:3",TQnormal(Act[[1]][[3]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("1:4",TQnormal(Act[[1]][[4]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("1:5",TQnormal(Act[[1]][[5]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("1:6",TQnormal(Act[[1]][[6]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("2:2",TQnormal(Act[[2]][[2]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("2:3",TQnormal(Act[[2]][[3]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("2:4",TQnormal(Act[[2]][[4]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("2:5",TQnormal(Act[[2]][[5]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("2:6",TQnormal(Act[[2]][[6]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("3:3",TQnormal(Act[[3]][[3]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("3:4",TQnormal(Act[[3]][[4]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("3:5",TQnormal(Act[[3]][[5]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("3:6",TQnormal(Act[[3]][[6]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("4:4",TQnormal(Act[[4]][[4]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("4:5",TQnormal(Act[[4]][[5]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("4:6",TQnormal(Act[[4]][[6]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("5:5",TQnormal(Act[[5]][[5]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("5:6",TQnormal(Act[[5]][[6]],1000)); siHist(TQ1n,1,66,xlab=63)
+> TQ1n <- list("6:6",TQnormal(Act[[6]][[6]],1000)); siHist(TQ1n,1,66,xlab=63)
+```
