@@ -44,6 +44,7 @@ http://vladowiki.fmf.uni-lj.si/doku.php?id=notes:clu:cluster
 > source("https://raw.githubusercontent.com/bavla/Rnet/master/R/Pajek.R")
 > Net <- net2matrix("Terror50tot.net")
 > dim(Net) 
+> n <- nrow(Net); nm <- n-1
 > # Max / Tolerant
 > RM <- RC2dendro("Terr50maxTol.clu")
 > HM <- read.csv("Terr50maxTolH.vec",header=FALSE,skip=51)[[1]]
@@ -53,13 +54,12 @@ http://vladowiki.fmf.uni-lj.si/doku.php?id=notes:clu:cluster
 > class(RM) <- "hclust"
 > RM$call <- "Pajek.data"
 > RM$labels <- rownames(Net)
-> n <- nrow(Net); nm <- n-1
 > RM$order <- orDendro(RM$merge,nm)
 > plot(RM,hang=-1,cex=0.7,main="Terror 50/Maximum/Tolerant",lwd=1)
 > CMT5 <- cutree(RM, k = 5)
 > table(CMT5)
 > # Average / Tolerant
-> RI <- Pajek2R("Terr50avgTol.clu")
+> RI <- RC2dendro("Terr50avgTol.clu")
 > HI <- read.csv("Terr50avgTolH.vec",header=FALSE,skip=51)[[1]]
 > RI$height <- HI
 > RI$method <- "Average/Tolerant"
@@ -175,12 +175,12 @@ We will use the approach from https://github.com/bavla/Cores/wiki/papTervis
 > JS <- paste(ddir,"terror/Ter12core.json",sep="")
 > Core <- fromJSON(JS,flatten=TRUE)
 > L <- unlist(Core$Tlabs)
-> ind <- as.integer(names(L))
-> cnam <- rep("",m); cnam[ind] <- unname(L)
 > Tmin <- Core$time[1]; Tmax <- Core$time[2]
 > # construct the matrix 
 > n <- (k*(k+1))%/%2; m <- Tmax-Tmin
 > T <- matrix(NA,nrow=n,ncol=m)
+> ind <- as.integer(names(L))
+> cnam <- rep("",m); cnam[ind] <- unname(L)
 > colnames(T) <- cnam
 > i <- 0; rnam <- rep("",n)
 > for(u in 1:k) { 
