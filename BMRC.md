@@ -114,7 +114,8 @@ From the dendrogram, we see that there are 6 clusters. We save the partition in 
 
 ## Visualizing the network matrix - heatmap
 
-https://cran.r-project.org/web/packages/plot.matrix/vignettes/plot.matrix.html
+To produce heatmaps we will use the package 
+[plot.matrix](https://cran.r-project.org/web/packages/plot.matrix/vignettes/plot.matrix.html):
 
 ```
 > library('plot.matrix')
